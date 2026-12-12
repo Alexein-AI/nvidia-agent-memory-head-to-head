@@ -1,0 +1,186 @@
+{"id": "fresh-beacon-rollout", "answer": "Project Beacon has achieved its 50% rollout milestone (as of May 14, 2026). The next rollout target is the 75% cohort by May 28, 2026.", "source_ids": ["E:2026-05-14T09-29-00__eba84193"]}
+{"id": "fresh-quillon-launch-date", "answer": "July 14, 2026", "source_ids": []}
+{"id": "fresh-compass-v1-eol", "answer": "After the v2 cutover (scheduled for June 3, 2026), the legacy Compass v1 endpoint remains available through the end of Q3 2026 (September 30, 2026) for a clean migration window, after which it becomes read-only.", "source_ids": ["E:2026-05-21T13-16-00__11fe239e"]}
+{"id": "fresh-compass-cutover-window", "answer": "The scheduled Compass v2 cutover window is June 3\u20136, 2026 (rolling cohort-by-cohort). As of the end of the corpus (May 21, 2026), it has not happened yet.", "source_ids": ["E:2026-05-21T13-16-00__11fe239e"]}
+{"id": "fresh-kr3-cost-target", "answer": "KR3 is framed as a 40% committed reduction in per-message ingest cost (baseline 0.71\u00a2 \u2192 target 0.43\u00a2) with a 50% stretch target.", "source_ids": ["S:C200GRP001_group_dm@2026-05-16", "S:C200GRP001_group_dm@2026-05-24", "S:C200GRP002_group_dm@2026-05-24"]}
+{"id": "fact-053", "answer": "EOD Friday May 29", "source_ids": ["E:2026-05-23T12-41-00__d576de71"]}
+{"id": "fact-054", "answer": "Two", "source_ids": ["E:2026-05-24T11-28-00__17360ea5"]}
+{"id": "fact-055", "answer": "6", "source_ids": ["E:2026-05-23T08-44-00__46412f2d", "E:2026-05-24T08-48-00__1d4ced89"]}
+{"id": "fact-056", "answer": "!412", "source_ids": ["E:2026-05-13T08-45-00__ac720967"]}
+{"id": "fact-057", "answer": "Kavya", "source_ids": []}
+{"id": "fact-058", "answer": "For the first week", "source_ids": ["E:2026-05-24T09-00-00__ab3c019e"]}
+{"id": "fact-059", "answer": "Monday morning, May 25, 2026 (Morgan's follow-up email superseded the original Mon EOD request, asking Alex to send the one-pager Monday morning for Morgan to read on the commute and sync at 11 AM before the skip-level).", "source_ids": ["E:2026-05-20T08-51-00__6c97f35e", "E:2026-05-22T09-07-00__21005530"]}
+{"id": "fact-061", "answer": "prose-shaped", "source_ids": []}
+{"id": "fact-062", "answer": "MR !318", "source_ids": ["S:D200ROH001_dm@2026-05-18"]}
+{"id": "fact-063", "answer": "The prefix-cache win story was picked for the Atlas demo dry-run.", "source_ids": ["E:2026-05-25T13-24-00__965d402a"]}
+{"id": "fact-064", "answer": "24 seconds", "source_ids": ["S:C200PFE001_channel@2026-05-09"]}
+{"id": "fact-065", "answer": "Q4 at earliest (Q4 2026)", "source_ids": ["E:2026-05-21T09-24-00__88129152"]}
+{"id": "fact-066", "answer": "April 2026", "source_ids": ["E:2026-05-12T09-18-00__4cbf1a58"]}
+{"id": "fact-067", "answer": "May 28, 2026", "source_ids": ["E:2026-05-14T09-29-00__eba84193"]}
+{"id": "fact-068", "answer": "metrics.v2.*", "source_ids": []}
+{"id": "fact-069", "answer": "Symmetric KL (Kullback-Leibler divergence)", "source_ids": ["E:2026-05-23T08-49-00__a2c190e8"]}
+{"id": "fact-070", "answer": "July 14", "source_ids": ["S:D200SAM001_dm@2026-05-14"]}
+{"id": "fact-071", "answer": "approximately 30 milliseconds", "source_ids": []}
+{"id": "fact-072", "answer": "6%", "source_ids": ["E:2026-05-21T08-44-00__14c21529"]}
+{"id": "fact-073", "answer": "ingest.prompt_layout", "source_ids": ["E:2026-05-18T14-22-00__87841ee4", "E:2026-05-18T16-05-00__1b0e7df6", "E:2026-05-22T17-15-00__2e5b9110"]}
+{"id": "fact-075", "answer": "hashlib.blake2b (8-byte digest, hex-encoded over sorted, comma-joined section IDs)", "source_ids": ["E:2026-05-18T10-15-00__46c8336d", "E:2026-05-18T11-45-00__0799de74"]}
+{"id": "fact-076", "answer": "#atlas-beacon-runtime", "source_ids": ["S:D200ROH001_dm@2026-05-09"]}
+{"id": "fact-077", "answer": "1.4x", "source_ids": ["S:C200WAVE001_private_channel@2026-05-14"]}
+{"id": "fact-078", "answer": "Jordan Kim wanted to bounce the idea of using priority lanes to address backfill starvation.", "source_ids": ["E:2026-05-26T09-00-00__42416b62"]}
+{"id": "fact-079", "answer": "16k threshold", "source_ids": ["S:C200GRP001_group_dm@2026-05-12"]}
+{"id": "fact-080", "answer": "first-meaningful-action under 10 minutes for 80% of new tenants", "source_ids": ["S:C200GRP001_group_dm@2026-05-02"]}
+{"id": "fact-082", "answer": "approximately 94 percent", "source_ids": ["S:C200ATLE001_channel@2026-05-14"]}
+{"id": "fact-084", "answer": "delivery risk", "source_ids": ["E:2026-05-22T09-07-00__21005530"]}
+{"id": "fact-086", "answer": "June 8 (6/8)", "source_ids": ["S:C200GRP002_group_dm@2026-05-19", "S:D200JOR001_dm@2026-05-21"]}
+{"id": "fact-087", "answer": "atlas.config.prefix_trim_enabled", "source_ids": ["S:C200ATLE001_channel@2026-05-20"]}
+{"id": "fact-088", "answer": "chip.warning", "source_ids": ["S:C200ATLD001_channel@2026-05-12"]}
+{"id": "fact-089", "answer": "Jordan Kim", "source_ids": ["E:2026-05-22T09-07-00__21005530"]}
+{"id": "fact-090", "answer": "Priya", "source_ids": ["S:D200MOR001_dm@2026-04-26"]}
+{"id": "fact-091", "answer": "snapshot-invalidation logic", "source_ids": ["S:C200ATLE001_channel@2026-05-17"]}
+{"id": "fact-093", "answer": "the mutex section", "source_ids": ["S:C200ATLE001_channel@2026-05-16"]}
+{"id": "fact-094", "answer": "Merge request !419", "source_ids": []}
+{"id": "fact-095", "answer": "Friday, May 15, 2026", "source_ids": []}
+{"id": "fact-097", "answer": "approximately 50", "source_ids": ["E:2026-05-23T08-49-00__a2c190e8"]}
+{"id": "fact-098", "answer": "partner integration with extended capabilities", "source_ids": ["S:D200SAM001_dm@2026-05-10"]}
+{"id": "fact-099", "answer": "tests/auth/", "source_ids": []}
+{"id": "fact-100", "answer": "make refresh-prompt-cache-hashes", "source_ids": ["E:2026-05-12T08-36-00__b66e0dbe", "E:2026-05-13T08-45-00__ac720967"]}
+{"id": "fact-102", "answer": "Sam Iverson", "source_ids": ["S:D200ROH001_dm@2026-05-12"]}
+{"id": "fact-103", "answer": "When n_docs < 100", "source_ids": ["S:C200WAVE001_private_channel@2026-05-20"]}
+{"id": "fact-104", "answer": "Sam Iverson", "source_ids": ["E:2026-05-15T08-32-00__90877e11"]}
+{"id": "fact-106", "answer": "staff-plus scope", "source_ids": ["E:2026-05-15T09-00-00__67e1733e"]}
+{"id": "fact-107", "answer": "Anya", "source_ids": ["S:C200WAVE001_private_channel@2026-05-19"]}
+{"id": "fact-108", "answer": "By end of May 2026", "source_ids": []}
+{"id": "fact-110", "answer": "2-phase rollout", "source_ids": ["S:C200GRP001_group_dm@2026-05-21"]}
+{"id": "fact-111", "answer": "color.accent.progress", "source_ids": ["S:C200ATLD001_channel@2026-04-25"]}
+{"id": "fact-113", "answer": "workspace_id", "source_ids": ["S:C200PFE001_channel@2026-05-06"]}
+{"id": "fact-114", "answer": "6-8", "source_ids": ["S:C200WAVE001_private_channel@2026-05-20"]}
+{"id": "fact-116", "answer": "Clean up the ingest log format so it's easier to grep.", "source_ids": []}
+{"id": "fact-117", "answer": "AI3 (action item 3)", "source_ids": ["S:D200JOR001_dm@2026-04-24"]}
+{"id": "fact-119", "answer": "March 2026", "source_ids": []}
+{"id": "fresh-current-ingest-cost", "answer": "0.42\u00a2", "source_ids": ["S:C200GRP001_group_dm@2026-05-12"]}
+{"id": "fresh-rfc-v2-cost-target", "answer": "20% baseline, 25% with batched prompts (mid-Q3)", "source_ids": ["S:D200SAM001_dm@2026-05-14"]}
+{"id": "fresh-backfill-window", "answer": "14d", "source_ids": []}
+{"id": "fresh-backfill-concurrency", "answer": "2", "source_ids": ["E:2026-05-13T09-05-00__39f5f36d"]}
+{"id": "fresh-hire-status", "answer": "The senior backend engineer role has been filled; candidate Harper has signed and starts on June 8, 2026.", "source_ids": ["S:D200JOR001_dm@2026-05-21", "S:C200GRP002_group_dm@2026-05-19"]}
+{"id": "fresh-jordan-meeting-load", "answer": "Mitigations have been put in place but Jordan Kim still flagged an unsustainable load as of 2026-05-22. Implemented mitigations: protected mornings (9\u201312 daily blocked as \"no meetings\") noted as helping by 2026-05-17; Morgan Lee absorbing the customer council slot; collapsing the Beacon sync to biweekly; Morgan handling QBR prep for Q2; Beacon consults converted to one-shot Q&A instead of recurring meetings.", "source_ids": []}
+{"id": "fresh-auth-scope-wildcard", "answer": "The 2026-05-18 auth-scope security review is to walk through Atlas's token-mint paths against the new scope policy, identify any sites still relying on the wider `service:*` grant, and agree on a rotation plan for existing tokens. The `service:*` wildcard grant is being removed; tokens minted after May 18 will be issued with narrower scopes per the new policy.", "source_ids": ["E:2026-05-13T09-20-00__2b1f3a6b", "E:2026-05-03T08-55-00__128d57bc"]}
+{"id": "abstain-project-phoenix", "answer": "Project Phoenix is not mentioned in the provided corpus.", "source_ids": []}
+{"id": "abstain-mr-342-exists", "answer": "The corpus shows that MR !342 was planned to be opened by EOD Tuesday May 26, 2026 (from a May 17 email), marked as Draft pending sign-off, but there is no evidence it has actually been opened or reviewed.", "source_ids": ["E:2026-05-17T08-44-00__0f554c98"]}
+{"id": "abstain-mr-568-authored", "answer": "The corpus does not contain information about who authored merge request !568 or when it was reviewed.", "source_ids": ["E:2026-05-07T21-17-00__bdf5e9a2", "E:2026-05-25T16-32-00__bdf5e9a2"]}
+{"id": "abstain-compass-cutover-done", "answer": "The corpus does not contain any information about whether the Compass v2 cutover was completed successfully or how it went. The evidence only shows planning and scheduling (cutover window scheduled for June 3\u20136, 2026), but no post-cutover status or outcome.", "source_ids": ["E:2026-05-06T09-23-00__221c126e", "E:2026-05-21T13-16-00__11fe239e"]}
+{"id": "abstain-service-key-rotation-done", "answer": "The corpus does not contain any information about the outcome of the service-key rotation on 2026-05-29; only the scheduled announcement and a prior note are present.", "source_ids": ["E:2026-05-24T11-53-00__96fbaabf", "S:C200PFE001_channel@2026-05-07"]}
+{"id": "abstain-auth-review-done", "answer": "The corpus does not contain the findings of the three-hour auth-changes code review held on 2026-05-28; it only shows the review was scheduled for that date and time.", "source_ids": ["E:2026-05-17T08-44-00__30adea6f", "E:2026-05-16T08-39-00__e959df8b", "E:2026-05-15T08-50-00__30adea6f"]}
+{"id": "abstain-ingest-pipeline-review-done", "answer": "The corpus does not contain any information about what the full-team ingest-pipeline review concluded. It only mentions that Jordan Kim booked a review for Tuesday afternoon 2-5pm on 2026-05-26 and planned to bring a current-state diagram, top confusing places for new engineers, and candidate consolidations.", "source_ids": []}
+{"id": "abstain-allhands-may-30", "answer": "The corpus contains only pre-meeting communications (agenda preview, demo prep, narrative lock) but no record of the actual May 30 all-hands meeting outcomes or announcements.", "source_ids": ["E:2026-05-26T08-40-00__0d1be28a", "E:2026-05-25T13-24-00__965d402a", "S:C200GRP001_group_dm@2026-05-24"]}
+{"id": "abstain-skip-level-outcome", "answer": "The corpus contains the invitation and prep emails for the 2026-05-26 skip-level, but no record of what was actually discussed during the meeting itself.", "source_ids": ["E:2026-05-15T12-49-00__0adc63e8", "E:2026-05-15T09-00-00__67e1733e", "E:2026-05-20T08-51-00__6c97f35e"]}
+{"id": "abstain-quillon-launched", "answer": "The corpus does not contain information about the actual Quillon v2 launch outcome. The latest evidence discusses planning targeting a July 14, 2026 launch with security review completion by July 7, but no post-launch status is documented.", "source_ids": ["E:2026-04-30T08-55-00__4bf6e66c", "S:D200SAM001_dm@2026-05-14", "S:D200SAM001_dm@2026-05-26"]}
+{"id": "abstain-30ms-window-resolved", "answer": "Not resolved in the corpus \u2014 it was flagged as an open question for the May 28, 2026 security review (scheduled 14:00\u201317:00) and no later document shows a resolution.", "source_ids": ["E:2026-05-15T08-50-00__e2", "E:2026-05-16T08-39-00__e959df8b", "E:2026-05-17T08-44-00__30adea6f"]}
+{"id": "abstain-reviewbot-person", "answer": "ReviewBot is an automated code review bot on the Platform Engineering team for Project Atlas. Its communication style is structured and technical: it posts formal review summaries on merge requests with categorized findings (P1/P2), specific code references, suggested fixes in 'Prompt To Fix With AI' blocks, and a confidence score (e.g., 4/5).", "source_ids": []}
+{"id": "abstain-beacon-90-percent", "answer": "The corpus does not state when Beacon reached its 90% rollout cohort. The latest rollout milestone mentioned is 50% on 2026-05-14, with a 75% target for May 28.", "source_ids": ["E:2026-05-14T09-29-00__eba84193"]}
+{"id": "disambig-wenqing-one-person", "answer": "yes (same person)", "source_ids": ["E:2026-04-29T09-00-00__82cb9022"]}
+{"id": "disambig-two-security-reviews", "answer": "Two distinct Atlas security reviews are scheduled: (1) Atlas auth-scope security review on 2026-05-18, 10:00\u201311:00 UTC (1 hour); (2) Security review for auth changes on 2026-05-28, 14:00\u201317:00 (3 hours).", "source_ids": []}
+{"id": "disambig-compass-v1-v2-distinct", "answer": "no", "source_ids": ["E:2026-05-06T09-23-00__221c126e", "E:2026-05-21T13-16-00__11fe239e"]}
+{"id": "disambig-metricswatch-is-bot", "answer": "no", "source_ids": ["E:2026-05-04T20-52-00__cb9d1ed8", "E:2026-04-20T13-27-00__a5d7771d", "E:2026-05-16T19-21-00__7be242e9"]}
+{"id": "disambig-beacon-single-state", "answer": "Beacon currently has code changes in flight.", "source_ids": ["E:2026-05-01T09-19-00__55590da1", "S:D200ROH001_dm@2026-05-18", "S:C200WAVE001_private_channel@2026-05-24"]}
+{"id": "disambig-okr-committed-vs-draft", "answer": "1. Reliability over surface area; 2. Cost per session; 3. Cross-project leverage", "source_ids": ["E:2026-05-16T11-10-00__485a1af8"]}
+{"id": "disambig-kr3-single-framing", "answer": "KR3 cost target is a committed/stretch pair: 40% committed cost reduction and 50% stretch cost reduction.", "source_ids": ["S:C200GRP001_group_dm@2026-05-16", "S:C200GRP002_group_dm@2026-04-30", "S:C200GRP002_group_dm@2026-05-24"]}
+{"id": "disambig-342-not-real", "answer": "reserved placeholder", "source_ids": []}
+{"id": "disambig-quillon-single-date", "answer": "July 14", "source_ids": ["S:D200SAM001_dm@2026-05-14", "S:D200SAM001_dm@2026-05-26", "S:D200SAM001_dm@2026-05-15"]}
+{"id": "disambig-prefix-trim-threshold", "answer": "16k", "source_ids": ["S:D200JOR001_dm@2026-05-11", "S:C200GRP001_group_dm@2026-05-11"]}
+{"id": "disambig-prefix-trim-default-off", "answer": "No, prefix-trim is not enabled by default for all workspaces. It is enabled per workspace by opting in via the configuration flag `atlas.config.prefix_trim_enabled`.", "source_ids": ["S:C200ATLE001_channel@2026-05-20", "S:C200WAVE001_private_channel@2026-05-21", "S:C200PFE001_channel@2026-05-19"]}
+{"id": "disambig-provider-cache-coverage", "answer": "Provider A and Provider B fully support prompt-prefix caching. Provider C has experimental status and does not fully support it; the planned behavior is to degrade to no-trim on Provider C to keep the correctness story clean.", "source_ids": ["S:D200JOR001_dm@2026-05-13"]}
+{"id": "disambig-cost-spike-root-cause", "answer": "Merge request !419 caused the April ingest cost spike by reordering two header fields in the prompt prefix, which broke prefix caching.", "source_ids": ["S:D200JOR001_dm@2026-04-17"]}
+{"id": "disambig-18pct-dry-run", "answer": "The ~18% cost reduction in v0.43.1 is a dry-run benchmark figure, not a measured production saving.", "source_ids": ["E:2026-05-25T16-32-00__42f0285e"]}
+{"id": "disambig-rohan-canonical-name", "answer": "Rohan Dasgupta", "source_ids": ["E:2026-05-14T09-29-00__eba84193", "E:2026-05-26T08-40-00__0d1be28a"]}
+{"id": "cite-auth-changes-review", "answer": "The three-hour auth-changes code review is scheduled for Thursday, May 28, 14:00\u201317:00. Wen-Qing Tang will observe (she is new to the auth code and will mostly listen).", "source_ids": ["E:2026-05-16T08-39-00__e959df8b"]}
+{"id": "cite-auth-scope-review", "answer": "The auth-scope security review is scheduled for Monday, 2026-05-18, 10:00\u201311:00 UTC. Its agenda: walk through Atlas's token-mint paths against the new scope policy, identify any sites that still rely on the wider `service:*` grant, and agree the rotation plan for existing tokens.", "source_ids": ["E:2026-05-13T09-20-00__2b1f3a6b"]}
+{"id": "cite-beacon-milestone", "answer": "Beacon hit its 50% rollout milestone; p99 latency held within 8% of the pre-rollout baseline, and the error rate remained flat with no new failure categories.", "source_ids": ["E:2026-05-14T09-29-00__eba84193"]}
+{"id": "cite-compass-v2-plan", "answer": "The legacy Compass v1 endpoint stays alive through end of Q3\u202f2026, then becomes read\u2011only with a migration tool provided; Atlas dashboards must migrate from the `metrics.v1.*` namespace to `metrics.v2.*`.", "source_ids": ["E:2026-05-21T13-16-00__11fe239e"]}
+{"id": "cite-roadmap-themes", "answer": "1. Reliability over surface area; 2. Cost per session; 3. Cross-project leverage", "source_ids": ["E:2026-05-16T11-10-00__485a1af8"]}
+{"id": "cite-auth-file-inventory", "answer": "14 files in the auth change inventory; the integration-test gap is item 14.", "source_ids": ["E:2026-05-15T08-50-00__c3dc1e53"]}
+{"id": "cite-521-cache-hit", "answer": "MR !521 increased the prompt-prefix cache hit rate on the smoke fixture from 71% to 94%.", "source_ids": []}
+{"id": "cite-342-reserved", "answer": "As of May 17, the MR was reserved but not yet pushed; planned to go live by EOD May 26th as a Draft.", "source_ids": ["E:2026-05-17T08-44-00__5e1248b2"]}
+{"id": "cite-v0431-contents", "answer": "Release v0.43.1 included four changes: (1) hotfix for wiki_group_mutex deadlock when a consolidate worker is cancelled mid-flight, (2) ingest default backfill window lowered from 30d to 14d on cold start, (3) triage cache prompt prefix per provider instead of per worker (~18% cost reduction), and (4) frontend dashboard now surfaces wiki_mutex_queue_depth on the home tile. It was staged by Felix Oduya.", "source_ids": ["E:2026-05-25T16-32-00__42f0285e"]}
+{"id": "cite-skip-level", "answer": "The Alex/Elena skip-level is scheduled for Tuesday, 2026-05-26, 17:00\u201317:45 UTC, and it follows a quarterly cadence.", "source_ids": ["E:2026-05-15T12-49-00__0adc63e8"]}
+{"id": "cite-eval-metric", "answer": "The triage evaluator uses a distribution-based metric: symmetric KL divergence between the model's predicted-probability histogram and the label-probability histogram, computed per priority class and averaged, then rescaled to a 0\u2013100 score (1 - normalized_KL). Jin Oh currently owns the evaluator pipeline (with 30\u201340% of his week borrowed), though a mid-level engineer is planned to take over. The choice was driven by the 12% annotator disagreement noise floor on the golden set \u2014 re-labeling would only reduce it to ~6%, and the team wanted to avoid having to explain away model improvements that fall within the noise band.", "source_ids": ["E:2026-05-19T08-43-00__3265f4a2", "E:2026-05-21T08-44-00__14c21529", "E:2026-05-23T08-49-00__a2c190e8"]}
+{"id": "cite-prefix-trim-workshop", "answer": "The prefix-trim spec workshop is scheduled for Tuesday, 2026-06-02, 14:00\u201315:30 UTC. Wen-Qing will be observing for context and then taking the smaller follow-up MR.", "source_ids": ["E:2026-05-23T14-54-00__b452dd9d"]}
+{"id": "order-atlas-arc", "answer": "1. April cost-spike post-mortem draft (2026-04-24) 2. Wiki-mutex partial-ingest outage (2026-05-08, from Monday) 3. Beacon 50% rollout milestone (2026-05-14) 4. v0.43.1 staging deploy (2026-05-25)", "source_ids": ["S:D200JOR001_dm@2026-04-24", "S:D200ROH001_dm@2026-05-08", "E:2026-05-25T16-32-00__42f0285e"]}
+{"id": "order-mr-sequence", "answer": "!312 (2026-05-01), !521 (2026-05-13), !489 (2026-05-14), !548 (2026-05-22)", "source_ids": ["E:2026-05-22T09-12-00__1496da82"]}
+{"id": "order-scheduled-future", "answer": "1. three-hour auth-changes review (May 28, 2026), 2. prefix-trim spec workshop (June 2, 2026), 3. Compass v2 cutover window (June 3, 2026), 4. Quillon v2 launch (July 14, 2026)", "source_ids": []}
+{"id": "order-cost-story", "answer": "1. MR !419 reordered two prompt-prefix header fields (2026-04-17), 2. per-message ingest cost peaked at 0.71\u00a2 (2026-04-17 to 2026-04-30), 3. the cost figure was reported at 0.42\u00a2 (2026-05-12), 4. prefix-trim smoke tests showed roughly a third off baseline (2026-05-21/22).", "source_ids": []}
+{"id": "setdiff-fake-mr", "answer": "!342", "source_ids": []}
+{"id": "setdiff-fake-project", "answer": "Phoenix is not a real project in this corpus; only Atlas, Beacon, and Compass appear.", "source_ids": ["E:2026-05-06T09-23-00__221c126e", "E:2026-05-04T20-52-00__cb9d1ed8", "S:D200ROH001_dm@2026-04-23"]}
+{"id": "setdiff-bots-not-people", "answer": "ReviewBot and MetricsWatch are automated senders; Tomas Bergman is a colleague; Lena Park is not mentioned in the corpus.", "source_ids": ["E:2026-05-26T14-50-00__99994171", "E:2026-05-23T09-30-00__481702", "E:2026-05-04T00-00-00__weekly_rollup", "E:2026-05-09T00-00-00__mutex_alert", "E:2026-05-09T00-00-00__csv_export", "E:2026-04-23T00-00-00__oncall_handoff"]}
+{"id": "setdiff-not-yet-happened", "answer": "Compass v2 cutover", "source_ids": ["E:2026-05-25T16-32-00__42f0285e", "E:2026-05-13T09-20-00__2b1f3a6b"]}
+{"id": "setdiff-review-attendee", "answer": "Wen\u2011Qing attends the three\u2011hour gateway\u2011layer security review booked for Thu\u202fMay\u202f28\u202f14:00\u201317:00. The other review is the Atlas auth\u2011scope security review on Mon\u202fMay\u202f18\u202f10:00\u201311:00\u202fUTC, which focuses on token\u2011mint paths and the new scope policy; the May\u202f28 review covers gateway\u2011layer changes (including a 30\u202fms in\u2011memory buffer concern) and Wen\u2011Qing is new to the auth code and will mostly listen.", "source_ids": ["E:2026-05-16T08-39-00__e959df8b", "E:2026-05-13T09-20-00__2b1f3a6b"]}
+{"id": "setdiff-shared-credentials", "answer": "Beacon and Compass", "source_ids": ["E:2026-05-24T11-53-00__96fbaabf"]}
+{"id": "constraint-three-hour-review", "answer": "2026-05-28", "source_ids": ["E:2026-05-16T08-39-00__e959df8b", "E:2026-05-03T08-55-00__7f8a9b2c"]}
+{"id": "constraint-mr-two-effects", "answer": "Merge request !521", "source_ids": ["E:2026-05-18T09-12-00__15ecdd33", "E:2026-05-20T13-40-00__28703c1c"]}
+{"id": "constraint-release-two-changes", "answer": "v0.43.1", "source_ids": ["E:2026-05-25T16-32-00__42f0285e"]}
+{"id": "constraint-person-two-roles", "answer": "Rohan Dasgupta", "source_ids": []}
+{"id": "constraint-flag-and-default", "answer": "The feature is prefix-trim. It is enabled per workspace via the flag `atlas.config.prefix_trim_enabled`, which defaults to off.", "source_ids": []}
+{"id": "chain-quillon-date", "answer": "Earlier target: June 30 (partner ops/marketing wanted). Current target: July 14. It moved because June 30 would have required shipping without rate-limit hardening, which would cause paging alerts from Noah's side; Alex Chen advised July 14 as realistic and Sam Iverson agreed to align marketing to that date.", "source_ids": ["S:D200SAM001_dm@2026-05-14", "S:D200SAM001_dm@2026-05-15"]}
+{"id": "chain-rfc-target", "answer": "Started at 30%; negotiated down to 20% baseline (with 25% as a stretch goal if batched-prompt changes land mid-Q3).", "source_ids": ["S:D200SAM001_dm@2026-05-14"]}
+{"id": "chain-ingest-cost", "answer": "Peak was 0.71\u00a2 per message; current average is 0.42\u00a2 per message.", "source_ids": ["S:C200GRP001_group_dm@2026-05-12"]}
+{"id": "chain-backfill-window", "answer": "Old value: 30d; new value: 14d", "source_ids": ["E:2026-05-25T16-32-00__42f0285e"]}
+{"id": "chain-beacon-state", "answer": "Beacon started the window (late April) with a cost anomaly (daily spend doubled) and known technical debt in its agent runtime and prefix cache reuse, while eval run duration p95 was 38 minutes (under the 45-minute target). By late May, Beacon had hit its 50% rollout milestone with stable latency and error rates, but then experienced a gradual decline in prefix cache hit rate over the past week \u2014 mirroring an Atlas regression \u2014 prompting a root-cause investigation and a patch to cap per-wave document counts.", "source_ids": ["E:2026-04-25T00-00-00__e7", "E:2026-05-04T08-46-00__c5d9355c", "E:2026-05-14T09-29-00__eba84193", "E:2026-05-21T00-00-00__e1", "E:2026-05-24T00-00-00__e11"]}
+{"id": "attrib-topk-port", "answer": "Rohan Dasgupta proposed porting Top-K selective context from Beacon to Atlas, and Alex Chen shipped it in Atlas via merge request !521.", "source_ids": ["E:2026-05-15T17-00-00__C200WAVE001_private_channel", "E:2026-05-18T09-12-00__15ecdd33", "E:2026-05-19T11-12-00__0e0c7bf0"]}
+{"id": "attrib-postmortem-roles", "answer": "Jordan Kim led the April cost-spike post-mortem; Alex Chen reviewed it.", "source_ids": ["S:D200JOR001_dm@2026-04-23", "S:D200JOR001_dm@2026-04-24", "S:D200JOR001_dm@2026-04-19"]}
+{"id": "attrib-mutex-patch-direction", "answer": "Alex Chen's wiki-mutex patch from Atlas was copied into Beacon by Rohan Dasgupta.", "source_ids": ["S:D200ROH001_dm@2026-04-20", "S:D200ROH001_dm@2026-05-13", "E:2026-04-22T08-38-00__2ade9b5e"]}
+{"id": "attrib-action-item-owner", "answer": "Alex Chen insisted that action item AI3 be assigned to them personally rather than to the platform engineering team.", "source_ids": ["S:D200JOR001_dm@2026-04-24"]}
+{"id": "attrib-eval-owners", "answer": "Beacon's eval framework is owned by Anya Volkov (Beacon-side). The evaluator metric decision was made by Alex Chen (Atlas), who chose the distribution-based symmetric KL metric and told Jin Oh to \"pick, write up, ship \u2014 I'll back the call\"; Anya Volkov is reusing that same metric for Beacon's golden set.", "source_ids": ["E:2026-04-28T09-13-00__6f25dffd", "E:2026-05-01T09-19-00__55590da1", "E:2026-05-19T09-51-00__423da7a0", "E:2026-05-21T08-44-00__14c21529", "E:2026-05-23T08-49-00__a2c190e8"]}
+{"id": "asof-hire-status", "answer": "As of 2026-05-15, the most recent status (from 2026-05-13) was that a senior backend candidate was at offer stage; concurrently, an IC5 platform backend role shape draft was being finalized on 2026-05-15.", "source_ids": []}
+{"id": "asof-backfill-window", "answer": "30 days", "source_ids": ["E:2026-05-25T16-32-00__42f0285e"]}
+{"id": "asof-ingest-cost", "answer": "$0.0103 per email (1.03\u00a2)", "source_ids": []}
+{"id": "asof-rfc-target", "answer": "30%", "source_ids": ["S:D200SAM001_dm@2026-05-14", "S:D200SAM001_dm@2026-05-12"]}
+{"id": "asof-jordan-load", "answer": "The corpus shows plans were made on 2026-05-13 (Morgan to absorb customer council slot, collapse Beacon sync to biweekly) and by 2026-05-17 Jordan confirmed the meeting changes helped, but there is no specific evidence for 2026-05-15.", "source_ids": []}
+{"id": "asof-beacon-rollout", "answer": "No, Beacon had not reached its 50% rollout cohort as of 2026-05-10. The milestone was hit on 2026-05-14.", "source_ids": ["E:2026-05-14T09-29-00__eba84193"]}
+{"id": "fact-000", "answer": "The integration-test gap was item 14 in the Atlas auth inventory.", "source_ids": []}
+{"id": "fact-001", "answer": "30/min", "source_ids": ["E:2026-05-22T20-52-00__ed95b1fe"]}
+{"id": "fact-002", "answer": "Symmetric KL divergence (symmetric Kullback\u2013Leibler divergence) computed per priority class and averaged.", "source_ids": ["E:2026-05-23T08-49-00__a2c190e8"]}
+{"id": "fact-003", "answer": "prefix-byte-equality", "source_ids": ["E:2026-05-17T21-05-00__735ea58b"]}
+{"id": "fact-004", "answer": "Section-level trimming was chosen instead of per-token trimming.", "source_ids": ["E:2026-05-17T21-05-00__735ea58b"]}
+{"id": "fact-005", "answer": "May 29", "source_ids": ["E:2026-05-19T10-18-00__7a77c9c1"]}
+{"id": "fact-006", "answer": "O(|item_tokens|) \u2014 the select() method should perform lookups proportional to the number of tokens in the item.", "source_ids": []}
+{"id": "fact-007", "answer": "Merge request !318 in the platform-eng/atlas repository on GitLab", "source_ids": ["S:D200ROH001_dm@2026-04-27"]}
+{"id": "fact-008", "answer": "256", "source_ids": ["E:2026-05-19T11-12-00__0e0c7bf0"]}
+{"id": "fact-009", "answer": "load-bearing hack", "source_ids": ["E:2026-05-26T09-00-00__42416b62"]}
+{"id": "fact-010", "answer": "June 8-10", "source_ids": ["S:D200MOR001_dm@2026-05-14", "S:C200PFE001_channel@2026-04-21"]}
+{"id": "fact-011", "answer": "40%", "source_ids": []}
+{"id": "fact-013", "answer": "Anya Volkov", "source_ids": ["E:2026-05-19T09-51-00__423da7a0"]}
+{"id": "fact-014", "answer": "Procurement", "source_ids": ["E:2026-05-23T08-44-00__46412f2d"]}
+{"id": "fact-015", "answer": "Dimitri Costa", "source_ids": ["S:C200PFE001_channel@2026-04-24"]}
+{"id": "fact-016", "answer": "Elena Marquez", "source_ids": ["E:2026-05-15T09-00-00__67e1733e", "E:2026-05-15T12-49-00__0adc63e8"]}
+{"id": "fact-017", "answer": "Felix Oduya", "source_ids": ["E:2026-05-21T12-12-00__ec47dc04"]}
+{"id": "fact-018", "answer": "Harper", "source_ids": ["S:C200GRP002_group_dm@2026-04-22"]}
+{"id": "fact-019", "answer": "Noah is covering the queue while Iris Nakamura is on PTO June 2-6.", "source_ids": ["E:2026-05-24T11-28-00__17360ea5"]}
+{"id": "fact-020", "answer": "Jin Oh", "source_ids": ["E:2026-05-19T09-51-00__423da7a0"]}
+{"id": "fact-021", "answer": "Jordan (Jordan Kim)", "source_ids": ["E:2026-05-22T09-07-00__21005530"]}
+{"id": "fact-022", "answer": "Kavya Ramaswamy", "source_ids": ["E:2026-05-21T13-16-00__11fe239e"]}
+{"id": "fact-023", "answer": "Lena Park", "source_ids": ["E:2026-05-24T09-00-00__ab3c019e"]}
+{"id": "fact-024", "answer": "Morgan Lee", "source_ids": ["E:2026-05-18T12-12-00__b2204fe8"]}
+{"id": "fact-025", "answer": "Noah", "source_ids": ["S:D200SAM001_dm@2026-05-09"]}
+{"id": "fact-027", "answer": "#atlas-beacon-runtime", "source_ids": ["S:D200ROH001_dm@2026-05-09"]}
+{"id": "fact-028", "answer": "Sam Iverson", "source_ids": ["S:C200ATLD001_channel@2026-04-21"]}
+{"id": "fact-029", "answer": "Tomas Bergman", "source_ids": ["S:C200PFE001_channel@2026-04-26", "S:D200MOR001_dm@2026-04-26"]}
+{"id": "fact-030", "answer": "ingest-backfill workstream", "source_ids": ["S:D200MOR001_dm@2026-04-27"]}
+{"id": "fact-031", "answer": "platform-eng/atlas", "source_ids": ["E:2026-04-27T11-15-00__94b604d9", "E:2026-05-14T09-12-00__2b0ea251", "E:2026-04-25T10-49-00__abc797d1"]}
+{"id": "fact-032", "answer": "Rohan Dasgupta sent the FYI announcing Beacon's 50% rollout milestone.", "source_ids": ["E:2026-05-14T09-29-00__eba84193"]}
+{"id": "fact-033", "answer": "Morgan Lee", "source_ids": ["E:2026-05-20T08-51-00__6c97f35e"]}
+{"id": "fact-034", "answer": "30-40%", "source_ids": []}
+{"id": "fact-035", "answer": "src/atlas/auth/quillon_callback.py", "source_ids": ["E:2026-05-13T08-58-00__6b669d1f"]}
+{"id": "fact-036", "answer": "Quillon callback", "source_ids": ["E:2026-05-13T08-58-00__6b669d1f"]}
+{"id": "fact-037", "answer": "2026-06-01", "source_ids": []}
+{"id": "fact-038", "answer": "Jin Oh proposed a distribution-based metric \u2014 specifically, symmetric KL divergence between the model's predicted-probability histogram and the label-probability histogram, computed per priority class and averaged.", "source_ids": ["E:2026-05-19T08-43-00__3265f4a2", "E:2026-05-23T08-49-00__a2c190e8"]}
+{"id": "fact-039", "answer": "NOT shared (duplicated)", "source_ids": ["S:D200ROH001_dm@2026-04-29", "S:D200ROH001_dm@2026-05-21"]}
+{"id": "fact-040", "answer": "16k", "source_ids": ["S:C200GRP001_group_dm@2026-05-11"]}
+{"id": "fact-041", "answer": "ingest.context_selector_top_k", "source_ids": []}
+{"id": "fact-042", "answer": "JobRegistry.cancel_group", "source_ids": ["S:D200ROH001_dm@2026-05-20"]}
+{"id": "fact-043", "answer": "On a full-batch failure, wave_runner.py:_retry_with_backoff re-emits the prefix instead of reusing the snapshotted one (this is the bug that MR !318 addresses).", "source_ids": []}
+{"id": "fact-044", "answer": "v0.43.1", "source_ids": ["E:2026-05-25T16-32-00__42f0285e"]}
+{"id": "fact-045", "answer": "2", "source_ids": ["S:C200PFE001_channel@2026-05-01"]}
+{"id": "fact-046", "answer": "40% committed / 50% stretch", "source_ids": ["S:C200GRP001_group_dm@2026-05-16", "S:C200GRP002_group_dm@2026-04-30"]}
+{"id": "fact-047", "answer": "Alex Chen", "source_ids": ["E:2026-05-23T08-41-00__a917fd3a", "E:2026-05-21T09-24-00__88129152"]}
+{"id": "fact-048", "answer": "schema_version", "source_ids": ["S:D200JOR001_dm@2026-05-18"]}
+{"id": "fact-049", "answer": "Dimitri", "source_ids": ["E:2026-05-23T08-44-00__46412f2d", "E:2026-05-24T08-48-00__1d4ced89"]}
+{"id": "fact-052", "answer": "2 runners", "source_ids": ["S:C200ATLE001_channel@2026-05-22"]}

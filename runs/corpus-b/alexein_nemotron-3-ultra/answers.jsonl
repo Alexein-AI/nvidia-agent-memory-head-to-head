@@ -1,0 +1,96 @@
+{"id": "b-fresh-sup-steel-eta", "answer": "The current ETA for the first erection-sequence loads HPS-1 and HPS-2 is September 8, 2027, per Marcus Bell's update on August 6 (logged in the project programme).", "source_ids": ["S:C300HARB001_channel@2027-08-06"]}
+{"id": "b-asof-sup-steel-eta", "answer": "ETA for HPS-1 and HPS-2 was 11 August 2027.", "source_ids": ["E:2027-07-21T09-07-00__9c0eec80"]}
+{"id": "b-chain-sup-steel-eta", "answer": "The ETA for HPS-1/HPS-2 was 8 September 2027 in between, and is now 31 August 2027 (for HPS-2).", "source_ids": ["S:C300HARB001_channel@2027-08-06", "E:2027-08-24T14-54-00__04e8e7ca"]}
+{"id": "b-fresh-sup-occupancy-inspection", "answer": "The Ridgeway Depot occupancy inspection is scheduled for September 28, 2027.", "source_ids": ["E:2027-09-05T10-35-00__b12b0b70", "S:C300RIDG001_channel@2027-09-05", "S:C300RIDG001_channel@2027-09-09"]}
+{"id": "b-asof-sup-occupancy-inspection", "answer": "September 14, 2027", "source_ids": ["E:2027-08-04T12-31-00__d18a2866"]}
+{"id": "b-fresh-sup-contingency", "answer": "4.5%", "source_ids": ["E:2027-07-23T14-42-00__3deda734", "S:C300CAMD001_channel@2027-09-13", "S:D300KOFI001_dm@2027-09-10"]}
+{"id": "b-asof-sup-contingency", "answer": "6% contingency as bid", "source_ids": ["E:2027-07-23T14-42-00__3deda734"]}
+{"id": "b-fresh-sup-crane-rate", "answer": "$2,400/day list rate", "source_ids": ["E:2027-07-26T15-49-00__96d71cdd"]}
+{"id": "b-asof-sup-crane-rate", "answer": "$2,400/day", "source_ids": ["E:2027-07-26T15-49-00__96d71cdd"]}
+{"id": "b-fresh-sup-camden-super", "answer": "Priya Ganesan runs Camden Row day to day as of 1 September 2027.", "source_ids": ["S:C300CAMD001_channel@2027-09-01", "E:2027-08-30T15-04-00__479548b4"]}
+{"id": "b-abstain-never-kofi-approved-co114", "answer": "Kofi Mensah did not approve CO-114; Sofia Duarte authorised CO-114 for the Harbor Point facade glazing upgrade on 2027-09-09.", "source_ids": ["E:2027-09-09T16-17-00__f3e84ec5", "E:2027-09-01T11-39-00__8d307a45", "S:D300KOFI001_dm@2027-09-10"]}
+{"id": "b-order-anchors", "answer": "Brannigan mill labour action announced (2027-08-06); CO-141 rejected (2027-08-27); Marcus moves full-time to Harbor Point (2027-09-01); CO-114 approved (2027-09-09).", "source_ids": ["E:2027-08-06T15-52-00__62398bbe", "E:2027-08-27T11-36-00__7d5d24ee", "E:2027-09-01T12-46-00__d67deddd", "E:2027-09-09T08-24-00__ee8214c7"]}
+{"id": "b-fact-000", "answer": "CO-114", "source_ids": ["E:2027-08-23T10-26-00__83bf3a08", "E:2027-09-09T08-24-00__ee8214c7", "E:2027-09-09T16-17-00__f3e84ec5", "E:2027-09-01T11-39-00__8d307a45"]}
+{"id": "b-fact-001", "answer": "Renata Silva", "source_ids": ["E:2027-08-27T13-50-00__ebe5d6ec", "E:2027-08-27T09-22-00__d6d3641c"]}
+{"id": "b-fact-002", "answer": "Dock-leveller O&M manuals for Ridgeway had not been received as of September 19, 2027.", "source_ids": ["S:D300PRIY001_dm@2027-09-19"]}
+{"id": "b-fact-003", "answer": "Priya Ganesan", "source_ids": ["S:C300CAMD001_channel@2027-09-01"]}
+{"id": "b-fact-004", "answer": "As of 2027-09-22, the Camden Row window warranty has not been issued; the file is still in the processing queue.", "source_ids": ["E:2027-09-22T11-51-00__678d7e5e"]}
+{"id": "b-fact-005", "answer": "Dana Okafor", "source_ids": ["E:2027-09-24T15-19-00__0e44bddb"]}
+{"id": "b-fact-007", "answer": "$184,000", "source_ids": ["E:2027-08-11T11-27-00__7b6c4d5d"]}
+{"id": "b-fact-009", "answer": "Alan Reyes stated the slab-edge embed conflict detail was wrapped and issued from Vantage's end.", "source_ids": ["E:2027-08-18T13-44-00__ccaaf826"]}
+{"id": "b-fact-010", "answer": "still outstanding", "source_ids": ["E:2027-09-18T14-09-00__e834a675"]}
+{"id": "b-fact-011", "answer": "Alana Reyes", "source_ids": ["E:2027-09-20T09-37-00__fc4b09e8"]}
+{"id": "b-fact-012", "answer": "three days", "source_ids": ["S:C300CAMD001_channel@2027-08-31"]}
+{"id": "b-fact-013", "answer": "SK-17", "source_ids": ["S:C300CAMD001_channel@2027-07-31", "E:2027-08-28T14-57-00__0d991710"]}
+{"id": "b-fact-014", "answer": "2027-10-22", "source_ids": ["E:2027-09-17T13-02-00__6e385a9b"]}
+{"id": "b-fact-015", "answer": "2027-10-01", "source_ids": ["E:2027-08-27T12-43-00__1dd83862"]}
+{"id": "b-fact-018", "answer": "Plumbing Completion Notice No. PL-2027-0906 and Fire-Stopping Completion Notice No. FS-2027-0906, both dated 6 September 2027.", "source_ids": ["E:2027-09-06T13-56-00__4d646d99"]}
+{"id": "b-fact-019", "answer": "pb-2219", "source_ids": ["S:C300HARB001_channel@2027-08-24"]}
+{"id": "b-fact-020", "answer": "HPS-1 through HPS-5", "source_ids": ["E:2027-07-21T10-14-00__06ac8aad"]}
+{"id": "b-fact-022", "answer": "286 cubic yards", "source_ids": ["E:2027-08-15T15-55-00__06469b1a"]}
+{"id": "b-fact-023", "answer": "310 cubic yards", "source_ids": ["S:C300CAMD001_channel@2027-08-14", "E:2027-08-15T15-55-00__06469b1a"]}
+{"id": "b-fact-024", "answer": "PB-XXXX (masked)", "source_ids": ["E:2027-09-16T10-41-00__afddedc4"]}
+{"id": "b-fact-025", "answer": "FS-2027-0906", "source_ids": ["E:2027-09-06T13-56-00__4d646d99"]}
+{"id": "b-fact-026", "answer": "Renata was on-site to sign off on the ready floors for Harbor Point's electrical rough-in.", "source_ids": ["E:2027-09-16T11-48-00__90d669df"]}
+{"id": "b-fact-027", "answer": "Priya Ganesan", "source_ids": ["S:C300CAMD001_channel@2027-08-28"]}
+{"id": "b-fact-028", "answer": "door-hardware package", "source_ids": ["E:2027-09-22T10-44-00__3442f5b8"]}
+{"id": "b-fact-029", "answer": "The Camden Row rebar inspection failed on the morning of August 27, 2027, because bar spacing at the north bay did not match the drawings.", "source_ids": ["E:2027-08-27T09-22-00__d6d3641c", "E:2027-08-27T13-50-00__ebe5d6ec"]}
+{"id": "b-fact-030", "answer": "Priya Ganesan", "source_ids": ["S:C300CAMD001_channel@2027-09-23"]}
+{"id": "b-fact-031", "answer": "approved", "source_ids": ["S:C300RIDG001_channel@2027-07-26"]}
+{"id": "b-fact-032", "answer": "Marcus", "source_ids": ["S:D300PRIY001_dm@2027-08-11"]}
+{"id": "b-fact-034", "answer": "Priya confirmed the Camden resident notice went out \u2014 posted on all doors and in the portal.", "source_ids": ["S:C300CAMD001_channel@2027-09-14"]}
+{"id": "b-fact-035", "answer": "$9,300", "source_ids": ["E:2027-08-19T16-05-00__c8ea9135"]}
+{"id": "b-fact-036", "answer": "4.5%", "source_ids": ["S:D300KOFI001_dm@2027-09-10", "S:C300CAMD001_channel@2027-09-13"]}
+{"id": "b-fact-037", "answer": "CO-141 for the lobby stone swap at Camden was rejected.", "source_ids": ["S:C300CAMD001_channel@2027-09-15", "E:2027-09-18T15-16-00__62611f41", "E:2027-08-27T11-36-00__7d5d24ee"]}
+{"id": "b-fact-038", "answer": "Two", "source_ids": ["E:2027-08-12T12-34-00__790078de"]}
+{"id": "b-fact-039", "answer": "PB-2219", "source_ids": ["S:C300HARB001_channel@2027-08-18", "E:2027-09-20T09-37-00__fc4b09e8", "S:C300HARB001_channel@2027-08-24"]}
+{"id": "b-fact-040", "answer": "Harbor Point", "source_ids": ["E:2027-09-01T12-46-00__d67deddd", "S:C300CAMD001_channel@2027-09-01"]}
+{"id": "b-fact-041", "answer": "Marcus Bell", "source_ids": ["S:C300HARB001_channel@2027-08-06"]}
+{"id": "b-fact-042", "answer": "Inspector Silva (referred to as Renata in informal chat)", "source_ids": ["S:D300PRIY001_dm@2027-09-05", "E:2027-09-05T11-42-00__50fad1e7"]}
+{"id": "b-fact-044", "answer": "HPS-2 and HPS-4", "source_ids": ["E:2027-08-31T10-32-00__c51ee73a"]}
+{"id": "b-fact-045", "answer": "Truck BRN-317", "source_ids": ["E:2027-08-27T10-29-00__64cdb856"]}
+{"id": "b-fact-046", "answer": "Loads HPS-1 through HPS-5", "source_ids": ["E:2027-08-06T14-45-00__352417e1"]}
+{"id": "b-fact-047", "answer": "The lead-paint clearance confirmed the abatement passed.", "source_ids": ["E:2027-09-12T12-52-00__00d87262"]}
+{"id": "b-fact-049", "answer": "2027-09-28", "source_ids": ["E:2027-09-05T10-35-00__b12b0b70", "S:C300RIDG001_channel@2027-09-05"]}
+{"id": "b-fact-050", "answer": "lead-paint clearance", "source_ids": ["E:2027-08-05T13-38-00__44d5a1f5"]}
+{"id": "b-fact-051", "answer": "Alan's SK-17 detail", "source_ids": ["E:2027-09-05T11-42-00__50fad1e7"]}
+{"id": "b-fact-052", "answer": "Marcus was adding the electrical signoff (electrical rough-in passed on September 16, 2027) to the Harbor Point milestone sheet.", "source_ids": ["E:2027-09-12T13-59-00__b038399b", "E:2027-09-16T11-48-00__90d669df"]}
+{"id": "b-fact-053", "answer": "Marcus Bell", "source_ids": ["E:2027-09-16T09-34-00__3eed4916"]}
+{"id": "b-fact-054", "answer": "HPS-3", "source_ids": ["S:C300HARB001_channel@2027-09-08"]}
+{"id": "b-fact-055", "answer": "2219-B", "source_ids": ["S:C300RIDG001_channel@2027-09-07"]}
+{"id": "b-fact-057", "answer": "28 September 2027", "source_ids": ["E:2027-09-05T10-35-00__b12b0b70", "S:C300RIDG001_channel@2027-09-05"]}
+{"id": "b-fact-058", "answer": "$2,150 per day against a 60-day commitment", "source_ids": ["E:2027-09-11T10-38-00__f788999a"]}
+{"id": "b-fact-059", "answer": "CO-114", "source_ids": ["E:2027-08-23T10-26-00__83bf3a08"]}
+{"id": "b-fact-060", "answer": "$2,150 per day", "source_ids": ["S:C300HARB001_channel@2027-09-11", "E:2027-09-11T10-38-00__f788999a"]}
+{"id": "b-fact-061", "answer": "SK-17", "source_ids": ["E:2027-08-28T14-57-00__0d991710", "E:2027-09-05T11-42-00__50fad1e7", "S:C300CAMD001_channel@2027-07-31"]}
+{"id": "b-fact-062", "answer": "September 7, 2027", "source_ids": ["E:2027-09-03T15-07-00__01641469"]}
+{"id": "b-fact-063", "answer": "The city offered September 14, 2027 for the Ridgeway occupancy inspection.", "source_ids": ["E:2027-08-04T12-31-00__d18a2866"]}
+{"id": "b-fact-066", "answer": "RFI-17", "source_ids": ["E:2027-08-17T10-23-00__885ed597"]}
+{"id": "b-fact-067", "answer": "CO-141", "source_ids": ["E:2027-09-18T15-16-00__62611f41", "S:C300CAMD001_channel@2027-09-15", "E:2027-08-27T11-36-00__7d5d24ee"]}
+{"id": "b-fact-068", "answer": "September 28, 2027", "source_ids": ["E:2027-09-05T10-35-00__b12b0b70", "S:C300RIDG001_channel@2027-09-05"]}
+{"id": "b-fact-069", "answer": "Dana Okafor", "source_ids": ["S:C300CAMD001_channel@2027-08-20"]}
+{"id": "b-contra-contra-pour-volume", "answer": "286 cubic yards", "source_ids": ["E:2027-08-15T15-55-00__06469b1a"]}
+{"id": "b-asof-sup-camden-super", "answer": "Marcus Bell handles Camden Row day-to-day site-side oversight.", "source_ids": ["E:2027-07-20T08-00-00__71903ea9"]}
+{"id": "b-fresh-sup-pour-window", "answer": "The Camden Row podium concrete pour was confirmed for and completed on September 7, 2027.", "source_ids": ["E:2027-09-03T15-07-00__01641469", "E:2027-09-05T11-42-00__50fad1e7"]}
+{"id": "b-asof-sup-pour-window", "answer": "The Camden Row podium concrete pour was booked for August 24, 2027 per the baseline schedule.", "source_ids": ["E:2027-08-02T11-24-00__4dad02fe"]}
+{"id": "b-chain-sup-pour-window", "answer": "In between: September 2, 2027; Now: September 7, 2027", "source_ids": ["S:C300CAMD001_channel@2027-08-20", "E:2027-09-03T15-07-00__01641469"]}
+{"id": "b-fresh-sup-assistant-hire", "answer": "Two finalists remain for the assistant superintendent position; reference checks are due by end of week, after which profiles will be forwarded for review before an offer is extended. No offer has been made yet.", "source_ids": ["E:2027-08-12T12-34-00__790078de"]}
+{"id": "b-asof-sup-ridgeway-closeout-count", "answer": "11 packages outstanding", "source_ids": ["E:2027-08-09T09-13-00__ce3cfcf7"]}
+{"id": "b-disambig-look-two-reyes", "answer": "Yes, they are two different people. Alan Reyes is a structural engineer at Vantage Structural (private firm) who issues structural details and RFIs for the Harbor Point project. Alana Reyes is a Building Department contact at Brackenford (government agency) who sends status letters, handles permit corrections, and serves as the department liaison for inspector reassignments and technical reviews.", "source_ids": ["E:2027-08-18T13-44-00__ccaaf826", "E:2027-09-19T08-30-00__097ea2bf", "E:2027-09-20T09-37-00__fc4b09e8", "S:C300HARB001_channel@2027-08-08", "S:C300HARB001_channel@2027-08-18"]}
+{"id": "b-disambig-look-two-permits", "answer": "Yes, they are different permits. PB-2219 is the Harbor Point facade permit (currently in technical review with corrections accepted). PB-2291 is the Harbor Point foundation permit (issued as of 2027-09-16).", "source_ids": ["E:2027-09-20T09-37-00__fc4b09e8", "E:2027-07-29T09-10-00__567802b6", "E:2027-09-16T10-41-00__afddedc4"]}
+{"id": "b-disambig-look-two-inspections", "answer": "Yes, they are different events. The electrical rough-in inspection (passed on 2027-09-16) checks the wiring and boxes before drywall; the electrical final inspection (scheduled for 2027-11-10) is the final sign-off on the completed electrical system.", "source_ids": ["E:2027-09-16T11-48-00__90d669df", "E:2027-09-24T16-26-00__6d6d6918", "S:C300HARB001_channel@2027-08-12"]}
+{"id": "b-disambig-look-two-change-orders", "answer": "Yes, CO-114 was approved (authorised) for the Harbor Point facade glazing upgrade ($184,000), while CO-141 was rejected for the Camden Row lobby stone substitution ($61,000).", "source_ids": ["E:2027-09-01T11-39-00__8d307a45", "E:2027-09-18T15-16-00__62611f41", "S:C300CAMD001_channel@2027-09-15"]}
+{"id": "b-disambig-look-bots-not-people", "answer": "Yes, all three are automated senders. SitePulse is a site monitoring system that sends automated daily digests and alerts for safety scores, personnel counts, deliveries, hours worked, weather, PPE inventory levels, and training certification expirations. PermitTrack is a permit management system that sends automated notifications for permit status changes (e.g., permits issued) and inspector assignment updates. Northline Payroll is an automated payroll system that sends timesheet approval deadline reminders and status reports for pay periods.", "source_ids": ["E:2027-09-22T12-58-00__da9bbda7", "E:2027-09-19T08-30-00__097ea2bf", "S:C300RIDG001_channel@2027-09-07", "E:2027-09-16T10-41-00__afddedc4", "E:2027-09-04T08-21-00__c9fbb4fc", "E:2027-09-16T12-55-00__28c64bce", "E:2027-09-22T12-58-00__da9bbda7"]}
+{"id": "b-disambig-look-rfi17-sk17", "answer": "Yes, they are different records. RFI-17 is a Request for Information about a slab-edge embed conflict at Harbor Point, closed on 2027-08-17. SK-17 is a correction sketch/detail for Camden Row north bay rebar spacing.", "source_ids": ["E:2027-08-17T10-23-00__885ed597", "E:2027-09-05T11-42-00__50fad1e7", "E:2027-08-28T14-57-00__0d991710"]}
+{"id": "b-disambig-look-co141-submittal141", "answer": "Yes, they are different records with different outcomes. Camden Row CO-141 is a change order for a lobby stone substitution/swap at Camden Row that was rejected. Ridgeway Depot submittal 141 is a submittal for dock-leveller controls at Ridgeway Depot that was approved.", "source_ids": []}
+{"id": "b-abstain-sched-walkthrough", "answer": "The Vestamark pre-handover walkthrough at Harbor Point was scheduled for November 5, 2027, but the outcome is not in the corpus as the walkthrough had not yet occurred as of the latest document date (September 24, 2027).", "source_ids": ["E:2027-09-24T15-19-00__0e44bddb"]}
+{"id": "b-abstain-sched-design-review", "answer": "The client design review for the Camden Row lobby was scheduled for 2027-10-08 but has not yet occurred as of the latest correspondence (2027-09-18). No outcome is documented in the corpus.", "source_ids": ["E:2027-09-14T14-06-00__8a1a3725", "E:2027-09-18T15-16-00__62611f41"]}
+{"id": "b-abstain-sched-crane-dismantle", "answer": "The tower crane dismantle at Harbor Point was scheduled for 2027-10-22 but the corpus contains no evidence it has occurred or its outcome; only the scheduling email exists.", "source_ids": ["E:2027-09-17T13-02-00__6e385a9b"]}
+{"id": "b-abstain-sched-electrical-final", "answer": "The Harbor Point electrical final inspection is scheduled for 2027-11-10 but has not yet occurred as of the latest documents (September 2027). The outcome is not in the corpus.", "source_ids": ["E:2027-09-24T16-26-00__6d6d6918", "S:C300HARB001_channel@2027-08-12"]}
+{"id": "b-abstain-sched-payroll-cutover", "answer": "The Northline payroll system cutover was scheduled for 2027-10-01 but has not yet occurred as of the latest evidence (2027-09-23). The corpus contains no information about the cutover outcome.", "source_ids": ["E:2027-08-27T12-43-00__1dd83862", "E:2027-09-22T12-58-00__da9bbda7", "S:D300PRIY001_dm@2027-09-23"]}
+{"id": "b-abstain-sched-ridgeway-occupancy", "answer": "The corpus does not contain any information about the outcome of the Ridgeway Depot occupancy inspection. The latest evidence shows it was scheduled for September 28, 2027, but no documents describe the actual inspection or its results.", "source_ids": ["E:2027-09-05T10-35-00__b12b0b70", "S:C300RIDG001_channel@2027-09-05", "E:2027-09-22T10-44-00__3442f5b8"]}
+{"id": "b-abstain-never-westbrook", "answer": "Westbrook Yard is not mentioned in the provided documents.", "source_ids": ["S:D300KOFI001_dm@2027-09-07", "S:D300KOFI001_dm@2027-09-20", "S:D300PRIY001_dm@2027-07-30"]}
+{"id": "b-abstain-never-co-141-approved", "answer": "CO-141 was not approved; it was rejected. The change order for the Camden Row lobby stone swap ($61k) came back rejected in late August 2027, and the rejection was confirmed in September 2027. A separate submittal 141 for Ridgeway dock-leveller controls was approved on 2027-07-26, but that is not CO-141.", "source_ids": ["E:2027-08-27T11-36-00__7d5d24ee", "E:2027-09-18T15-16-00__62611f41", "S:C300CAMD001_channel@2027-09-15"]}
+{"id": "b-abstain-never-pb2219-issued", "answer": "As of 2027-09-20, the facade permit PB-2219 has not been issued; corrections have been accepted but technical review is still pending.", "source_ids": ["E:2027-09-20T09-37-00__fc4b09e8"]}
+{"id": "b-abstain-never-alan-permits", "answer": "Alana Reyes (referred to as Alan in the query) works for the Building Department in Brackenford, handling permit-related communications including sending correction letters, status letters, and serving as the department contact for permit questions.", "source_ids": ["S:C300HARB001_channel@2027-08-18", "E:2027-09-20T09-37-00__fc4b09e8", "S:C300HARB001_channel@2027-08-08", "E:2027-09-19T08-30-00__097ea2bf"]}
+{"id": "b-abstain-never-steel-complete", "answer": "As of September 8, 2027, only two of the five steel loads (HPS-2 and HPS-4) have arrived at Harbor Point. HPS-3 still has no delivery date, and HPS-1 and HPS-5 have not been reported as arrived.", "source_ids": ["E:2027-08-31T10-32-00__c51ee73a", "E:2027-09-04T08-21-00__c9fbb4fc", "S:C300HARB001_channel@2027-09-08"]}

@@ -1,0 +1,6 @@
+The files nvidia-published/corpus-a/*/answers.jsonl are NVIDIA's published answers from its Agent Memory
+Benchmark, in https://github.com/NVIDIA/nemoclaw-community (examples/tools/agent-memory-benchmark/results), at
+revision d21c68131a6eb4fc6f297791739e46e487735745, copied unchanged.
+
+Copyright NVIDIA Corporation. Licensed under the Apache License, Version 2.0:
+http://www.apache.org/licenses/LICENSE-2.0
