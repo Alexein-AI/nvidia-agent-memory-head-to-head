@@ -70,9 +70,9 @@ dollars, for its own runs.
    public HTTP API. Each corpus was written to it through the API, and each question was asked through Alexein's
    hosted MCP tool, `memory_search`, with a project key. The tool got the question text and nothing else. When
    these runs were made, that tool checked each memory against the question on every search, as the HTTP API's
-   `"fast": false` does, and every answer here came from such a search. The MCP tool no longer checks, and has no
-   setting for it, so a run through it now reads unchecked search. To ask for the checked search these runs used,
-   call `POST /v2/memory/search` with `"fast": false`.
+   `"fast": false` does, and every answer here came from such a search. The MCP tool now checks only when asked: a
+   rerun through it gets the checked search these runs used by sending `"fast": false` to `memory_search`, as the
+   HTTP API's search takes it too.
 3. **NVIDIA's agentic RAG as it ships.** NVIDIA's own adapter with its own settings: 6 questions at a time, 3 rounds
    of 3 queries, the top 5 results each.
 4. **The same models on both sides.** Two answering models, each run on both systems:
