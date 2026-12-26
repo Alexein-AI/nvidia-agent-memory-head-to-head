@@ -24,7 +24,7 @@ The write-up is on our blog:
 
 `results.json` has the same figures for every run, read from its files.
 
-Every Alexein answer here came from search that checked each memory against the question (`fast: false`), which is
+Every Alexein answer here came from search that checked each memory against the question (`check: true`), which is
 what Alexein's hosted MCP tool did on every search when these runs were made, on 11 December 2026 (see "How we
 tested").
 
@@ -70,8 +70,8 @@ dollars, for its own runs.
    public HTTP API. Each corpus was written to it through the API, and each question was asked through Alexein's
    hosted MCP tool, `memory_search`, with a project key. The tool got the question text and nothing else. When
    these runs were made, that tool checked each memory against the question on every search, as the HTTP API's
-   `"fast": false` does, and every answer here came from such a search. The MCP tool now checks only when asked: a
-   rerun through it gets the checked search these runs used by sending `"fast": false` to `memory_search`, as the
+   `"check": true` does, and every answer here came from such a search. The MCP tool now checks only when asked: a
+   rerun through it gets the checked search these runs used by sending `"check": true` to `memory_search`, as the
    HTTP API's search takes it too.
 3. **NVIDIA's agentic RAG as it ships.** NVIDIA's own adapter with its own settings: 6 questions at a time, 3 rounds
    of 3 queries, the top 5 results each.
