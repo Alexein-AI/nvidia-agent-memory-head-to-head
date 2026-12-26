@@ -24,6 +24,10 @@ The write-up is on our blog:
 
 `results.json` has the same figures for every run, read from its files.
 
+Every Alexein answer here came from search that checked each memory against the question (`fast: false`), which is
+what Alexein's hosted MCP tool did on every search when these runs were made, on 11 December 2026 (see "How we
+tested").
+
 ## What is here
 
 ```
@@ -64,7 +68,11 @@ dollars, for its own runs.
    at commit `d21c6813`. Its runner, its accounting proxy and its grader as published, with no file changed.
 2. **Alexein as it ships.** The production engine, built from the exact commit production runs, served over its
    public HTTP API. Each corpus was written to it through the API, and each question was asked through Alexein's
-   hosted MCP tool, `memory_search`, with a project key. The tool got the question text and nothing else.
+   hosted MCP tool, `memory_search`, with a project key. The tool got the question text and nothing else. When
+   these runs were made, that tool checked each memory against the question on every search, as the HTTP API's
+   `"fast": false` does, and every answer here came from such a search. The MCP tool no longer checks, and has no
+   setting for it, so a run through it now reads unchecked search. To ask for the checked search these runs used,
+   call `POST /v2/memory/search` with `"fast": false`.
 3. **NVIDIA's agentic RAG as it ships.** NVIDIA's own adapter with its own settings: 6 questions at a time, 3 rounds
    of 3 queries, the top 5 results each.
 4. **The same models on both sides.** Two answering models, each run on both systems:
